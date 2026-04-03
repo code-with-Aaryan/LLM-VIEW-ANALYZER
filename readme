@@ -1,0 +1,159 @@
+#  LLM Review Analyzer (Edith 🤖)
+
+##  Project Overview
+
+This project is a Python-based application that scrapes product data from a website and uses a Large Language Model (LLM) to analyze sentiment and generate summaries.
+
+The system is designed to demonstrate practical skills in:
+
+* Web scraping
+* Data preprocessing
+* LLM API integration
+* Data storage and handling
+
+---
+
+## Features
+
+* Scrapes product details (title, price, rating) from a website
+* Cleans and preprocesses text data
+* Uses OpenAI API to:
+
+  * Analyze sentiment (Positive / Negative / Neutral)
+  * Generate short summaries
+* Stores results in CSV format
+* Includes a simple interactive interface (Edith 🤖)
+
+---
+
+##  Tech Stack
+
+* Python
+* BeautifulSoup (Web Scraping)
+* Requests
+* Pandas
+* OpenAI API
+* python-dotenv
+
+---
+
+##  Project Structure
+
+```
+LLM VIEW ANALYZER/
+│
+# Main pipeline (Edith interface)
+# Scraping logic
+# LLM integration
+# API key (not shared) 
+# Final output
+```
+
+---
+
+## ⚙️ How to Run
+
+### 1️⃣ Clone the Repository
+
+```
+git clone <your-repo-link>
+cd LLM VIEW ANALYZER
+```
+
+### 2️⃣ Create Virtual Environment
+
+```
+python -m venv venv
+venv\Scripts\activate
+```
+
+### 3️⃣ Install Dependencies
+
+```
+pip install -r requirements.txt
+```
+
+### 4️⃣ Add API Key
+
+Create a `.env` file and add:
+
+```
+OPENAI_API_KEY=your_api_key_here
+```
+
+---
+
+### 5️⃣ Run the Project
+
+```
+python main.py
+```
+
+---
+
+## 💻 Sample Interaction
+
+```
+Hi, I’m Edith 🤖
+Your AI-powered review analyzer.
+
+Enter URL you want to scrape:
+http://books.toscrape.com
+```
+
+---
+
+## 📊 Output
+
+The results are stored in:
+
+```
+output/results.csv
+```
+
+### Example Columns:
+
+* title
+* price
+* rating
+* clean_text
+* sentiment
+* summary
+
+---
+
+##  Limitations
+
+* Currently processes limited items (to avoid API rate limits)
+* Sentiment is based on product titles (not full reviews)
+* Some encoding issues may occur (e.g., £ symbol)
+
+---
+
+##  Future Improvements
+
+* Add full review scraping
+* Improve sentiment accuracy
+* Add visualization (charts/graphs)
+* Build a web UI (Gradio/Streamlit)
+
+---
+
+##  Learning Outcome
+
+Through this project, I learned:
+
+* How to scrape structured data from websites
+* How to preprocess text for NLP tasks
+* How to integrate LLM APIs into applications
+* How to handle real-world issues like errors and rate limits
+
+---
+
+##  Conclusion
+
+This project demonstrates a complete pipeline from data collection to AI-powered analysis. It reflects practical implementation of LLMs in real-world scenarios.
+
+---
+
+ Developed as part of assignment submission
